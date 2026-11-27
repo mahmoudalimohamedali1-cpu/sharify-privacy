@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Sharify</title>
+  <meta name="description" content="Official Privacy Policy for Sharify (sharify.com). 100% local peer-to-peer Wi-Fi file sharing, Android SAF Status Saver, Private Vault, and transparent anonymous Firebase Analytics disclosure." />
+  <style>
+    :root {
+      --bg: #F6F5F1;
+      --surface: #FFFFFF;
+      --surface-2: #ECEAE4;
+      --border: #E2DFD7;
+      --border-strong: #D2CEC3;
+      --accent: #DF4B32;
+      --accent-soft: rgba(223, 75, 50, 0.10);
+      --accent-border: rgba(223, 75, 50, 0.24);
+      --success: #1F8A65;
+      --success-soft: rgba(31, 138, 101, 0.10);
+      --success-border: rgba(31, 138, 101, 0.28);
+      --text: #141416;
+      --muted: #5C5C63;
+      --subtle: #8C8C94;
+      --card-shadow: 0 6px 18px rgba(20, 20, 22, 0.04);
+      --mark-bg: #101012;
+      --mark-accent: #EB5E45;
+      --mark-ink: #F5F4F0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101012;
+        --surface: #18181B;
+        --surface-2: #212126;
+        --border: #2B2B31;
+        --border-strong: #3A3A42;
+        --accent: #EB5E45;
+        --accent-soft: rgba(235, 94, 69, 0.14);
+        --accent-border: rgba(235, 94, 69, 0.28);
+        --success: #2EA87D;
+        --success-soft: rgba(46, 168, 125, 0.14);
+        --success-border: rgba(46, 168, 125, 0.30);
+        --text: #F5F4F0;
+        --muted: #9A9AA3;
+        --subtle: #666670;
+        --card-shadow: none;
+        --mark-bg: #212126;
+        --mark-accent: #EB5E45;
+        --mark-ink: #F5F4F0;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      min-height: 100vh;
+      padding: 28px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+    html[lang="en"] body {
+      font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--card-shadow);
+      margin-bottom: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--mark-bg);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .logo-badge svg {
+      width: 30px;
+      height: 30px;
+      display: block;
+    }
+    .brand h1 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0;
+      color: var(--text);
+    }
+    html[lang="en"] .brand h1 {
+      letter-spacing: -0.02em;
+    }
+    .brand span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--subtle);
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+      text-align: start;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--success-soft);
+      border: 1px solid var(--success-border);
+      color: var(--success);
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 16px;
+      box-shadow: var(--card-shadow);
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card h2::before {
+      content: "";
+      width: 3px;
+      height: 18px;
+      border-radius: 2px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    .card p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul {
+      padding-inline-start: 22px;
+      color: var(--muted);
+    }
+    .card li {
+      margin-bottom: 8px;
+    }
+    .card strong { color: var(--text); font-weight: 600; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .stat {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .stat .label {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--subtle);
+      margin-bottom: 4px;
+    }
+    .stat .val {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    code {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      padding: 1px 7px;
+      border-radius: 6px;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84em;
+      font-variant-numeric: tabular-nums;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+    .hidden { display: none !important; }
+    footer {
+      text-align: center;
+      color: var(--subtle);
+      font-size: 0.84rem;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .card { padding: 20px; }
+      header { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo-badge" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.4 9.5A11.2 11.2 0 0 1 28.4 20.6" stroke="#F5F4F0" stroke-opacity="0.38" stroke-width="2.7" stroke-linecap="round"/>
+            <path d="M23.5 22.8A7.2 7.2 0 0 1 11.4 15.1" stroke="#F5F4F0" stroke-width="2.7" stroke-linecap="round"/>
+            <line x1="12.8" y1="23.2" x2="23.4" y2="12.6" stroke="#EB5E45" stroke-width="2.9" stroke-linecap="round"/>
+            <circle cx="12.8" cy="23.2" r="2.7" fill="#F5F4F0"/>
+            <circle cx="23.4" cy="12.6" r="3.4" fill="#EB5E45"/>
+          </svg>
+        </div>
+        <div>
+          <h1 id="hdr-title">Sharify — سياسة الخصوصية</h1>
+          <span>Package / Bundle ID: sharify.com</span>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language Switcher">
+        <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- ARABIC VERSION -->
+    <main id="content-ar">
+      <div class="card">
+        <div class="hero-pill">● نقل محلي 100% • إحصاءات استخدام مجهولة فقط • لا بيع للبيانات</div>
+        <h2>ملخص الخصوصية السريع</h2>
+        <p>
+          نحن في تطبيق <strong>Sharify</strong> (معرّف الحزمة: <code>sharify.com</code>) نضع خصوصية ملفاتك في المقام الأول. صُمّم التطبيق لتعمل جميع عمليات نقل الملفات والخزنة الخاصة بالكامل على جهازك وشبكة Wi-Fi المحلية فقط، دون الحاجة لتسجيل حساب، ودون رفع أي ملف أو صورة إلى أي خادم خارجي. نستخدم فقط إحصاءات أداء واستخدام مجهولة ومشفّرة عبر <strong>Firebase Analytics (Google LLC)</strong> لتحسين جودة التطبيق واستقراره.
+        </p>
+        <div class="grid">
+          <div class="stat">
+            <div class="label">تخزين ونقل الملفات</div>
+            <div class="val">على جهازك والشبكة المحلية فقط</div>
+          </div>
+          <div class="stat">
+            <div class="label">إحصاءات الأداء والاستقرار</div>
+            <div class="val">Firebase Analytics (مجهول ومشفّر)</div>
+          </div>
+          <div class="stat">
+            <div class="label">تاريخ السريان</div>
+            <div class="val">نوفمبر 2026 — الإصدار 1.0.0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>1. البيانات التي لا نجمعها ولا نرفعها أبداً</h2>
+        <p>لا يقوم تطبيق <strong>Sharify</strong> بجمع أو تخزين أو رفع أو بيع أي من بياناتك الشخصية أو محتوى ملفاتك:</p>
+        <ul>
+          <li>لا نجمع اسمك، بريدك الإلكتروني، رقم هاتفك، جهات اتصالك، أو أي بيانات تسجيل دخول.</li>
+          <li>لا نرفع صورك، فيديوهاتك، مستنداتك، أسماء ملفاتك، حالاتك المحفوظة، أو محتويات الخزنة الخاصة إلى Firebase أو أي خادم سحابي.</li>
+          <li>لا نجمع موقعك الجغرافي الدقيق (GPS) ولا نبيع أي بيانات لأطراف ثالثة أو شبكات إعلانية.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. إحصاءات الاستخدام والاستقرار (Firebase Analytics — Google LLC)</h2>
+        <p>
+          يعتمد تطبيق <strong>Sharify</strong> على حزمة <strong>Google Firebase Analytics</strong> (<code>firebase_core</code> و<code>firebase_analytics</code>) لجمع بيانات تشخيصية وإحصائية مجهولة ومجمّعة تساعدنا على فهم استقرار التطبيق وتحسين سرعة وتجربة الاستخدام:
+        </p>
+        <ul>
+          <li><strong>نوع البيانات المجمّعة:</strong> تفاعلات التطبيق المجهولة (مثل فتح الشاشات واستخدام الميزات العامة)، معلومات الأداء والاستقرار التقنية، ومُعرّفات مثيل التطبيق المجهولة (Firebase App Instance ID).</li>
+          <li><strong>التشفير أثناء النقل:</strong> تُنقل جميع بيانات التحليلات بشكل مشفّر بالكامل عبر بروتوكول HTTPS/TLS إلى خوادم Google Firebase.</li>
+          <li><strong>عزل كامل لملفاتك:</strong> لا يُرسل Firebase Analytics أبداً محتوى ملفاتك، صورك، فيديوهاتك، روابطك الشخصية، أو عناصر الخزنة الخاصة.</li>
+          <li><strong>عدم البيع أو المشاركة الإعلانية:</strong> تُستخدم هذه البيانات حصرياً لأغراض التحليل التقني وتحسين جودة التطبيق، ولا تُباع أو تُشارك مع أطراف ثالثة لأغراض الإعلانات المستهدفة.</li>
+          <li>يمكنك الاطلاع على سياسات Google عبر: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a> و<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">الخصوصية والأمان في Firebase</a>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. كيفية عمل نقل الملفات المحلي (Wi-Fi P2P &amp; Web Share)</h2>
+        <ul>
+          <li>تتم جميع عمليات إرسال واستقبال الملفات <strong>مباشرة بين الأجهزة (Peer-to-Peer)</strong> عبر شبكة الواي فاي المحلية الخاصة بك باستخدام بروتوكولات الشبكة المحلية (UDP / Bonjour mDNS / HTTP محلي).</li>
+          <li>أثناء جلسة مشاركة الويب (Web Share)، يعمل خادم محلي مؤقت داخل جهازك فقط طوال مدة الجلسة ويُغلق فوراً عند إنهائها. لا تمر الملفات عبر الإنترنت أو أي خادم وسيط.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. أذونات الجهاز وسبب استخدامها (بشفافية تامة)</h2>
+        <ul>
+          <li><strong>الشبكة المحلية والأجهزة القريبة</strong> (<code>NEARBY_WIFI_DEVICES</code> مع <code>neverForLocation</code> على أندرويد، و<code>NSLocalNetworkUsageDescription</code> على iOS): لاكتشاف الأجهزة القريبة على نفس شبكة Wi-Fi ونقل الملفات محلياً فقط — لا يُستخدم أبداً لتحديد موقعك الجغرافي.</li>
+          <li><strong>الوصول المحدد للوسائط</strong> (<code>READ_MEDIA_IMAGES</code> / <code>VIDEO</code> / <code>AUDIO</code>): لاختيار الملفات التي ترغب في إرسالها أو تشغيلها داخل التطبيق. نحن <strong>لا نطلب</strong> صلاحية الوصول الشامل لكافة الملفات (<code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+          <li><strong>إطار عمل التخزين الرسمي في أندرويد (SAF)</strong>: يُستخدم في ميزة حافظ حالات واتساب عبر <code>ACTION_OPEN_DOCUMENT_TREE</code> بحيث تمنح أنت الإذن يدوياً لمجلد الحالات فقط ويمكنك إلغاؤه في أي وقت.</li>
+          <li><strong>الكاميرا</strong> (<code>CAMERA</code>): تُستخدم حصرياً لمسح رموز QR للاقتران السريع بين الأجهزة أو قراءة الروابط. لا يتم تسجيل أي فيديو أو حفظ صور من الكاميرا.</li>
+          <li><strong>المصادقة الحيوية (البصمة / Face ID)</strong>: اختيارية لحماية الخزنة الخاصة على جهازك فقط. تتم معالجة البصمة بالكامل عبر نظام التشغيل (Android Keystore / iOS Secure Enclave) ولا يطّلع التطبيق على بياناتك الحيوية أبداً.</li>
+          <li><strong>الإشعارات وخدمة النقل في المقدمة</strong> (<code>POST_NOTIFICATIONS</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code>): لإظهار شريط تقدم نقل الملفات أو التنزيل بشكل موثوق دون انقطاع.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. مدير التحميل وحقوق الملكية الفكرية</h2>
+        <p>
+          يتيح مدير التحميل تنزيل الملفات المباشرة التي يدخلها المستخدم طوعاً من روابط عامة (مثل MP4 وPDF وZIP وبث HLS). يتصل جهازك مباشرة بالرابط الذي أدخلته دون المرور بخوادم وسيطة تابعة لنا. يلتزم تطبيق Sharify التزاماً تاماً بسياسات Google Play وApple App Store ولا يدعم التحميل من YouTube أو المحتوى المحمي بحقوق DRM.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. أمان الخزنة الخاصة وحذف البيانات</h2>
+        <p>
+          تُحفظ ملفات الخزنة الخاصة وإعداداتك محلياً داخل مساحة التطبيق الخاصة والمحمية على جهازك فقط. يمكنك تصدير ملفاتك أو حذفها نهائياً في أي وقت من داخل التطبيق، كما يؤدي مسح بيانات التطبيق أو إلغاء تثبيته إلى حذف جميع البيانات المحلية وإعادة تعيين معرّف مثيل Firebase المجهول.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. خصوصية الأطفال</h2>
+        <p>
+          تطبيق Sharify أداة تقنية عامة موجّهة للمستخدمين بعمر 13 عاماً فأكثر، ولا يجمع عن قصد أي بيانات شخصية من الأطفال دون سن 13 عاماً.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. التحديثات والتواصل معنا</h2>
+        <p>
+          قد نقوم بتحديث سياسة الخصوصية هذه عند إضافة ميزات جديدة مع توضيح تاريخ التحديث أعلى الصفحة. لأي استفسار متعلق بالخصوصية أو حقوق الاستخدام، يُرجى التواصل معنا عبر البريد الإلكتروني:
+          <br />
+          <strong><a href="mailto:privacy@sharify.com">privacy@sharify.com</a></strong>
+        </p>
+      </div>
+    </main>
+
+    <!-- ENGLISH VERSION -->
+    <main id="content-en" class="hidden">
+      <div class="card">
+        <div class="hero-pill">● 100% Local Transfers • Anonymous Analytics Only • No Data Sold</div>
+        <h2>Privacy at a Glance</h2>
+        <p>
+          At <strong>Sharify</strong> (Package / Bundle ID: <code>sharify.com</code>), your file privacy is built into the architecture. All peer-to-peer file transfers, saved statuses, downloads, and Private Vault items remain strictly on your device and local Wi-Fi network — requiring no user account and zero cloud file uploads. We use <strong>Firebase Analytics (Google LLC)</strong> solely for encrypted, anonymous app usage and stability telemetry to improve app quality.
+        </p>
+        <div class="grid">
+          <div class="stat">
+            <div class="label">File &amp; Media Storage</div>
+            <div class="val">On-Device &amp; Local LAN Only</div>
+          </div>
+          <div class="stat">
+            <div class="label">Usage &amp; Stability Telemetry</div>
+            <div class="val">Firebase Analytics (Encrypted)</div>
+          </div>
+          <div class="stat">
+            <div class="label">Effective Date</div>
+            <div class="val">November 2026 — Version 1.0.0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>1. Information We Do NOT Collect or Upload</h2>
+        <p><strong>Sharify</strong> never harvests, uploads to cloud servers, shares, or sells your personal identity or files:</p>
+        <ul>
+          <li>We do not collect your name, email address, phone number, contacts, or account credentials.</li>
+          <li>We never upload your photos, videos, filenames, documents, saved statuses, APK files, or Private Vault contents to Firebase or any external server.</li>
+          <li>We do not collect GPS location data, nor do we sell user data to third parties or behavioral advertising networks.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Anonymous Analytics &amp; Diagnostics (Firebase Analytics — Google LLC)</h2>
+        <p>
+          <strong>Sharify</strong> integrates <strong>Google Firebase Analytics</strong> (<code>firebase_core</code> and <code>firebase_analytics</code>) strictly to measure anonymous, aggregated app usage and stability so we can fix bugs and improve performance:
+        </p>
+        <ul>
+          <li><strong>Data Collected:</strong> Anonymous app interactions (such as screen views and high-level feature engagement), app performance/stability diagnostics, and anonymous device/app-instance identifiers (Firebase App Instance ID).</li>
+          <li><strong>Encrypted in Transit:</strong> All telemetry transmitted by the Firebase SDK is encrypted in transit using HTTPS/TLS.</li>
+          <li><strong>Zero Access to Your Files:</strong> No personal media, file contents, transfer payloads, local IP addresses, or Private Vault data are ever logged or transmitted to Firebase.</li>
+          <li><strong>No Data Sold or Shared for Ads:</strong> Analytics data is used exclusively for internal product analytics and stability — never sold or shared with third parties for advertising or cross-app tracking.</li>
+          <li>Learn more about Google's data safeguards in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy &amp; Security in Firebase</a>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. How Local File Transfer (Wi-Fi P2P &amp; Web Share) Works</h2>
+        <ul>
+          <li>All file transfers happen <strong>directly peer-to-peer</strong> over your local Wi-Fi network using LAN discovery (UDP broadcast / Bonjour mDNS) and direct local HTTP/TCP streams.</li>
+          <li>During a Web Share session, a temporary local web server runs solely inside your device while the session is active and shuts down immediately when you close it. Your files never leave your local network.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Device Permissions &amp; Transparent Purpose</h2>
+        <ul>
+          <li><strong>Local Network &amp; Nearby Wi-Fi Devices</strong> (<code>NEARBY_WIFI_DEVICES</code> with <code>neverForLocation</code> on Android; <code>NSLocalNetworkUsageDescription</code> on iOS): Strictly used to discover nearby devices on the same Wi-Fi network for local file transfers. Never used to derive your physical location.</li>
+          <li><strong>Scoped Media Access</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>): Used only to let you pick media to send, play, clean, or save to your gallery. Sharify intentionally does <strong>not</strong> request broad <code>MANAGE_EXTERNAL_STORAGE</code> access.</li>
+          <li><strong>Android Storage Access Framework (SAF)</strong>: Used for the Status Saver via Android's official <code>ACTION_OPEN_DOCUMENT_TREE</code> picker so you explicitly grant and control access to the statuses folder only.</li>
+          <li><strong>Camera</strong> (<code>CAMERA</code>): Used strictly to scan QR codes for instant device pairing and QR tools. No camera frames are recorded or uploaded.</li>
+          <li><strong>Biometrics (Fingerprint / Face ID)</strong>: Optional authentication for unlocking your on-device Private Vault. Biometric verification is handled exclusively by the OS (Android Keystore / iOS Secure Enclave); Sharify never sees or stores your biometric templates.</li>
+          <li><strong>Notifications &amp; Foreground Service</strong> (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>): Used to display real-time transfer and download progress reliably.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Download Manager &amp; Intellectual Property</h2>
+        <p>
+          When you paste a direct file URL (e.g., MP4, PDF, ZIP) or HLS stream into the Download Manager, your device connects directly to the source host you requested — no proxy or tracking server of ours sits in between. Sharify complies strictly with Google Play and Apple App Store policies and does not support downloading from YouTube or DRM-protected platforms.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>6. Private Vault Security &amp; Data Deletion</h2>
+        <p>
+          Files placed in the Private Vault and app preferences remain stored solely in your device's private app storage. You retain 100% control to restore or permanently delete vault items at any time from inside the app. Clearing app data or uninstalling Sharify permanently removes local storage and resets the anonymous Firebase App Instance ID.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          Sharify is a general-purpose utility app intended for users aged 13 and older and does not knowingly collect personal information from children under 13 years of age.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>8. Policy Updates &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy as new features are introduced, updating the effective date above. If you have any questions about privacy or data handling, please contact us at:
+          <br />
+          <strong><a href="mailto:privacy@sharify.com">privacy@sharify.com</a></strong>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 Sharify — <code>sharify.com</code>. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('content-ar').classList.toggle('hidden', !isAr);
+      document.getElementById('content-en').classList.toggle('hidden', isAr);
+      document.getElementById('btn-ar').classList.toggle('active', isAr);
+      document.getElementById('btn-en').classList.toggle('active', !isAr);
+      document.getElementById('hdr-title').textContent = isAr
+        ? 'Sharify — سياسة الخصوصية'
+        : 'Sharify — Privacy Policy';
+    }
+    // Auto-detect URL query ?lang=en for direct links from English store listings
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('lang') === 'en') {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
