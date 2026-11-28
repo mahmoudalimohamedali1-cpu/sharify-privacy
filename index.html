@@ -321,19 +321,21 @@
         <h2>3. كيفية عمل نقل الملفات المحلي (Wi-Fi P2P &amp; Web Share)</h2>
         <ul>
           <li>تتم جميع عمليات إرسال واستقبال الملفات <strong>مباشرة بين الأجهزة (Peer-to-Peer)</strong> عبر شبكة الواي فاي المحلية الخاصة بك باستخدام بروتوكولات الشبكة المحلية (UDP / Bonjour mDNS / HTTP محلي).</li>
-          <li>أثناء جلسة مشاركة الويب (Web Share)، يعمل خادم محلي مؤقت داخل جهازك فقط طوال مدة الجلسة ويُغلق فوراً عند إنهائها. لا تمر الملفات عبر الإنترنت أو أي خادم وسيط.</li>
+          <li>أثناء جلسة مشاركة الويب (Web Share) أو الاستقبال، يعمل خادم محلي مؤقت داخل جهازك فقط ويُغلق عند الضغط على إيقاف أو مغادرة الشاشة. لا تمر الملفات عبر الإنترنت أو أي خادم وسيط.</li>
+          <li>افتراضياً يطلب التطبيق موافقتك قبل استقبال ملفات من أي جهاز آخر، ويمكنك تفعيل رمز PIN إضافي.</li>
+          <li><strong>المتصفح المدمج:</strong> النص الذي تكتبه في شريط العنوان ولا يكون رابطاً يُرسَل إلى محرك البحث DuckDuckGo كطلب بحث، والصفحات التي تفتحها تُحمَّل مباشرة من مواقعها. لا يدعم التطبيق التحميل من YouTube أو منصات التواصل والبث.</li>
+          <li>النسخ الاحتياطي السحابي لبيانات التطبيق معطّل، لذلك لا تُرفع ملفات الخزنة أو الملفات المستلمة إلى أي نسخة احتياطية.</li>
         </ul>
       </div>
 
       <div class="card">
         <h2>4. أذونات الجهاز وسبب استخدامها (بشفافية تامة)</h2>
         <ul>
-          <li><strong>الشبكة المحلية والأجهزة القريبة</strong> (<code>NEARBY_WIFI_DEVICES</code> مع <code>neverForLocation</code> على أندرويد، و<code>NSLocalNetworkUsageDescription</code> على iOS): لاكتشاف الأجهزة القريبة على نفس شبكة Wi-Fi ونقل الملفات محلياً فقط — لا يُستخدم أبداً لتحديد موقعك الجغرافي.</li>
-          <li><strong>الوصول المحدد للوسائط</strong> (<code>READ_MEDIA_IMAGES</code> / <code>VIDEO</code> / <code>AUDIO</code>): لاختيار الملفات التي ترغب في إرسالها أو تشغيلها داخل التطبيق. نحن <strong>لا نطلب</strong> صلاحية الوصول الشامل لكافة الملفات (<code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+          <li><strong>الشبكة المحلية</strong> (<code>INTERNET</code> و<code>CHANGE_WIFI_MULTICAST_STATE</code>): لاكتشاف الأجهزة القريبة على نفس شبكة Wi-Fi (mDNS) ونقل الملفات محلياً فقط — لا يطلب التطبيق أي صلاحية موقع ولا يُستخدم لتحديد موقعك.</li>
+          <li><strong>الصور والفيديوهات والصوتيات</strong> (<code>READ_MEDIA_IMAGES</code> / <code>VIDEO</code> / <code>AUDIO</code>): شاشة الإرسال تعرض صور وفيديوهات وصوتيات جهازك في معرض مدمج لتختار منها ما تريد إرساله. تُقرأ الوسائط على جهازك فقط ولا تُرفع إلينا أبداً. نحن <strong>لا نطلب</strong> صلاحية الوصول الشامل لكافة الملفات (<code>MANAGE_EXTERNAL_STORAGE</code>).</li>
           <li><strong>إطار عمل التخزين الرسمي في أندرويد (SAF)</strong>: يُستخدم في ميزة حافظ حالات واتساب عبر <code>ACTION_OPEN_DOCUMENT_TREE</code> بحيث تمنح أنت الإذن يدوياً لمجلد الحالات فقط ويمكنك إلغاؤه في أي وقت.</li>
           <li><strong>الكاميرا</strong> (<code>CAMERA</code>): تُستخدم حصرياً لمسح رموز QR للاقتران السريع بين الأجهزة أو قراءة الروابط. لا يتم تسجيل أي فيديو أو حفظ صور من الكاميرا.</li>
           <li><strong>المصادقة الحيوية (البصمة / Face ID)</strong>: اختيارية لحماية الخزنة الخاصة على جهازك فقط. تتم معالجة البصمة بالكامل عبر نظام التشغيل (Android Keystore / iOS Secure Enclave) ولا يطّلع التطبيق على بياناتك الحيوية أبداً.</li>
-          <li><strong>الإشعارات وخدمة النقل في المقدمة</strong> (<code>POST_NOTIFICATIONS</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code>): لإظهار شريط تقدم نقل الملفات أو التنزيل بشكل موثوق دون انقطاع.</li>
         </ul>
       </div>
 
@@ -420,19 +422,21 @@
         <h2>3. How Local File Transfer (Wi-Fi P2P &amp; Web Share) Works</h2>
         <ul>
           <li>All file transfers happen <strong>directly peer-to-peer</strong> over your local Wi-Fi network using LAN discovery (UDP broadcast / Bonjour mDNS) and direct local HTTP/TCP streams.</li>
-          <li>During a Web Share session, a temporary local web server runs solely inside your device while the session is active and shuts down immediately when you close it. Your files never leave your local network.</li>
+          <li>During a Web Share or Receive session, a temporary local web server runs solely inside your device and shuts down when you tap Stop or leave that screen. Your files never leave your local network.</li>
+          <li>By default Sharify asks for your approval before accepting files from another device, and you can additionally require a 4-digit PIN.</li>
+          <li><strong>Built-in browser:</strong> text you type in the address bar that isn't a web address is sent to the DuckDuckGo search engine as a search query; pages you open are loaded directly from their websites. Downloading from YouTube or social media / streaming platforms is not supported.</li>
+          <li>Android cloud backup of app data is disabled, so Vault files and received files are never copied into any backup.</li>
         </ul>
       </div>
 
       <div class="card">
         <h2>4. Device Permissions &amp; Transparent Purpose</h2>
         <ul>
-          <li><strong>Local Network &amp; Nearby Wi-Fi Devices</strong> (<code>NEARBY_WIFI_DEVICES</code> with <code>neverForLocation</code> on Android; <code>NSLocalNetworkUsageDescription</code> on iOS): Strictly used to discover nearby devices on the same Wi-Fi network for local file transfers. Never used to derive your physical location.</li>
-          <li><strong>Scoped Media Access</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>): Used only to let you pick media to send, play, clean, or save to your gallery. Sharify intentionally does <strong>not</strong> request broad <code>MANAGE_EXTERNAL_STORAGE</code> access.</li>
+          <li><strong>Local Network</strong> (<code>INTERNET</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>): Used to discover nearby devices on the same Wi-Fi network (mDNS) and transfer files locally. Sharify requests no location permission and never derives your physical location.</li>
+          <li><strong>Photos, Videos &amp; Audio</strong> (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_AUDIO</code>): The Send screen shows your device's photos, videos and audio in a built-in gallery so you can select what to send. Media is read on your device only and is never uploaded to us. Sharify does <strong>not</strong> request broad <code>MANAGE_EXTERNAL_STORAGE</code> access.</li>
           <li><strong>Android Storage Access Framework (SAF)</strong>: Used for the Status Saver via Android's official <code>ACTION_OPEN_DOCUMENT_TREE</code> picker so you explicitly grant and control access to the statuses folder only.</li>
           <li><strong>Camera</strong> (<code>CAMERA</code>): Used strictly to scan QR codes for instant device pairing and QR tools. No camera frames are recorded or uploaded.</li>
           <li><strong>Biometrics (Fingerprint / Face ID)</strong>: Optional authentication for unlocking your on-device Private Vault. Biometric verification is handled exclusively by the OS (Android Keystore / iOS Secure Enclave); Sharify never sees or stores your biometric templates.</li>
-          <li><strong>Notifications &amp; Foreground Service</strong> (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code>): Used to display real-time transfer and download progress reliably.</li>
         </ul>
       </div>
 
